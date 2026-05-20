@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Pembayaran</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+<header>
+    <h1>Halaman Pembayaran</h1>
+</header>
+
+<main class="pembayaran">
+    <h2>Detail Pesanan</h2>
+    <p><strong>Produk:</strong> <span id="produk"></span></p>
+    <p><strong>Total Harga:</strong> Rp<span id="harga"></span></p>
+
+    <h3>Data Pembeli</h3>
+    <input type="text" id="nama" placeholder="Nama Lengkap">
+
+    <h3>Metode Pembayaran</h3>
+    <select id="metode">
+        <option value="">-- Pilih Metode --</option>
+        <option value="Transfer Bank">Transfer Bank</option>
+        <option value="E-Wallet">E-Wallet</option>
+        <option value="COD">Bayar di Tempat</option>
+    </select>
+
+    <br><br>
+    <button onclick="prosesPembayaran()">Bayar Sekarang</button>
+</main>
+
+  <script src="Alatt.js"></script>
+
+</body>
+</html>

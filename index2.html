@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembayaran - Mad Clean</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="index.html">
+</head>
+<body>
+
+<header>
+    <h1>Halaman Pembayaran</h1>
+</header>
+
+<main class="container-bayar">
+    <div class="card-pembayaran">
+        <a style="color: black;" href="index.html" class="back-link"><h3><b> Kembali ke Produk</h3></b></a>
+
+        <h2>Ringkasan Pesanan</h2>
+        
+        <div class="produk-info">
+            <img id="gambar-produk" class="img-bayar" alt="Produk">
+            <div class="detail-teks">
+                <p><strong>Produk:</strong> <span id="produk">-</span></p>
+                <p><strong>Material:</strong> <span id="material">-</span></p>
+                <p><strong>Ukuran:</strong> <span id="ukuran">-</span></p>
+                <p><strong>Total:</strong> <span class="harga-total">Rp<span id="harga">0</span></span></p>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="form-bayar">
+            <label for="nama">Nama Lengkap</label>
+            <input type="text" id="nama" placeholder="Masukkan nama Anda">
+
+            <label for="metode">Metode Pembayaran</label>
+            <select id="metode">
+                <option value="">-- Pilih Metode --</option>
+                <option value="E-Wallet">E-Wallet (OVO/DANA)</option>
+                <option value="COD">Cash On Delivery</option>
+            </select>
+
+            <button class="btn-bayar" onclick="prosesPembayaran()">Konfirmasi & Bayar Sekarang</button>
+        </div>
+    </div>
+</main>
+
+<script src="alat.js"></script>
+</body>
+</html>

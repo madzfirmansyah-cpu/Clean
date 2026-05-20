@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Produk - Mad Clean</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="index2.html">
+</head>
+<body>
+
+<header>
+    <marque><h1>Toko Alat Pembersih</h1></marque>
+    <h4>Terpercaya • Aman • Ori</h4>
+    <h2>Pilih satu produk</h2>
+</header>
+    
+<div class="produk-container">
+    <div class="produk" onclick="bukaModal('Pel Lantai', 'Pel lantai serat mikro yang sangat menyerap air.')">
+        <img src="Pel lantai.jpg" alt="Pel Lantai">
+        <h3>Pel Lantai</h3>
+        <p>Rp 100.000</p>
+        <button onclick="event.stopPropagation(); beliProduk('Pel Lantai', 100000, 'Pel lantai.jpg', 'Serat Mikro & Stainless', '120 cm')">Beli</button>
+    </div>
+
+    <div class="produk" onclick="bukaModal('Sapu Lantai', 'Sapu ijuk berkualitas tinggi.')">
+        <img src="Sapu.png" alt="Sapu Lantai">
+        <h3>Sapu Lantai</h3>
+        <p>Rp 120.000</p>
+        <button onclick="event.stopPropagation(); beliProduk('Sapu', 120000, 'Sapu.png', 'Serat Ijuk & Kayu', '110 cm')">Beli</button>
+    </div>
+
+    <div class="produk" onclick="bukaModal('Ember Premium', 'Ember plastik tebal kapasitas 15 liter.')">
+        <img src="Plastik.jpg" alt="Ember">
+        <h3>Ember Premium</h3>
+        <p>Rp 130.000</p>
+        <button onclick="event.stopPropagation(); beliProduk('Ember premium', 130000, 'Plastik.jpg', 'Plastik Polipropilena', '15 Liter')">Beli</button>
+    </div>
+
+    <div class="produk" onclick="bukaModal('Vacum Cleaner', 'Daya hisap turbo 1200W.')">
+        <img src="vacum.jpg" alt="Vacum">
+        <h3>Vacum Cleaner</h3>
+        <p>Rp 140.000</p>
+        <button onclick="event.stopPropagation(); beliProduk('Vacum cleaner', 140000, 'vacum.jpg', 'Plastik ABS & Motor Listrik', '30 x 15 cm')">Beli</button>
+    </div>
+
+    <div class="produk" onclick="bukaModal('Cairan Pembersih', 'Cairan konsentrat aroma pinus.')">
+        <img src="cairan.jpg" alt="Cairan">
+        <h3>Cairan Pembersih</h3>
+        <p>Rp 25.000</p>
+        <button onclick="event.stopPropagation(); beliProduk('Cairan Pembersih', 25000, 'cairan.jpg', 'Cairan Kimia Organik', '500 ml')">Beli</button>
+    </div>
+
+    <div class="produk" onclick="bukaModal('Sikat Kamar Mandi', 'Bulu sikat nilon ekstra kasar.')">
+        <img src="Sikat.png" alt="Sikat">
+        <h3>Sikat Kamar Mandi</h3>
+        <p>Rp 15.000</p>
+        <button onclick="event.stopPropagation(); beliProduk('Sikat Kamar Mandi', 15000, 'sikat.jpg', 'Nilon & Plastik PVC', '15 cm')">Beli</button>
+    </div>
+
+    <div class="produk" onclick="bukaModal('Kain Lap Microfiber', 'Teknologi microfiber magnetis.')">
+        <img src="kain.jpg" alt="Lap">
+        <h3>Kain Lap Microfiber</h3>
+        <p>Rp 10.000</p>
+        <button onclick="event.stopPropagation(); beliProduk('Kain Lap Microfiber', 10000, 'lap.jpg', 'Serat Poliester', '30 x 30 cm')">Beli</button>
+    </div>
+
+    <div class="produk" onclick="bukaModal('sapu lidi', 'Terbuat dari dahan kelapa alami.')">
+        <img src="Sapu lidi.jpg" alt="Sapu lidi">
+        <h3>sapu lidi</h3>
+        <p>Rp 35.000</p>
+        <button onclick="event.stopPropagation(); beliProduk('sapu lidi', 35000, 'Sapu lidi.jpg', 'Lidi Kelapa Alami', '90 cm')">Beli</button>
+    </div>
+
+    <div class="produk" onclick="bukaModal('kanebo', 'Kaca bening tanpa jejak air.')">
+        <img src="kanebo.jpg" alt="kanebo">
+        <h3>kanebo</h3>
+        <p>Rp 45.000</p>
+        <button onclick="event.stopPropagation(); beliProduk('kanebo', 45000, 'kanebo.jpg', 'PVA Synthetic Chamois', '43 x 32 cm')">Beli</button>
+    </div>
+
+    <div class="produk" onclick="bukaModal('pengki', 'pengki premium yang elastis.')">
+        <img src="pengkii.jpg" alt="pengkii">
+        <h3>Sarung Tangan Karet</h3>
+        <p>Rp 20.000</p>
+        <button onclick="event.stopPropagation(); beliProduk('pengki', 20000, 'pengkii.jpg', 'Plastik & Aluminium', '80 cm')">Beli</button>
+    </div>
+
+    <div class="produk" onclick="bukaModal('Tempat Sampah', 'Kapasitas 10 liter dengan penutup.')">
+        <img src="Tempat sampah.jpg" alt="Tempat Sampah">
+        <h3>Tempat Sampah</h3>
+        <p>Rp 85.000</p>
+        <button onclick="event.stopPropagation(); beliProduk('Tempat Sampah', 85000, 'sampah.jpg', 'Plastik HDPE', '10 Liter')">Beli</button>
+    </div>
+
+    <div class="produk" onclick="bukaModal('Kemoceng Bulu Ayam', 'Kemoceng tradisional dari bulu ayam asli untuk debu halus.')">
+        <img src="Kemoceng.jpg" alt="Kemoceng">
+        <h3>Kemoceng Bulu Ayam</h3>
+        <p>Rp 30.000</p>
+        <button onclick="event.stopPropagation(); beliProduk('Kemoceng Bulu Ayam', 30000, 'kemoceng.jpg', 'Bulu Ayam & Rotan', '50 cm')">Beli</button>
+    </div>
+</div>
+
+<div id="modalDeskripsi" class="modal" onclick="tutupModalLuar(event)">
+    <div class="modal-content">
+        <span class="close-btn" onclick="tutupModal()">&times;</span>
+        <h2 id="modalTitle">Nama Produk</h2>
+        <div class="modal-body">
+            <p id="modalText">Deskripsi produk akan muncul di sini.</p>
+        </div>
+        <button class="modal-close-button" onclick="tutupModal()">Tutup Detail</button>
+    </div>
+</div>
+
+<footer> 
+    <center><p>&copy; 2026 Mad Clean - Alat Kebersihan Terbaik</p></center>
+</footer>
+
+<script src="alat.js"></script>
+</body>
+</html>

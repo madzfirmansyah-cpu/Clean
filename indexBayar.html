@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Pembayaran</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+<header>
+    <left><h1>Pembayaran</left></h1>
+</header>
+
+<nav>
+    <a href="index.html">Kembali ke produk</a>
+</nav>
+
+<section class="pembayaran">
+    <h2>Ringkasan Pesanan</h2>
+    <ul id="ringkasanPesanan"></ul>
+    <p id="totalBayar">Total: Rp0</p>
+
+    <h3>Metode Pembayaran</h3>
+    <select id="metodePembayaran">
+        <option value="">-- Pilih Metode --</option>
+        <option value="Transfer Bank">Transfer Bank</option>
+        <option value="E-Wallet">E-Wallet (DANA / OVO / Gopay)</option>
+        <option value="COD">Cash On Delivery</option>
+    </select>
+
+    <button onclick="prosesPembayaran()">Bayar Sekarang</button>
+
+    <p id="statusPembayaran"></p>
+</section>
+
+<script src="alat.js"></script>
+</body>
+</html>
